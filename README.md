@@ -11,7 +11,7 @@
 
 ## 俯瞰ステージ版
 
-- v1.0（作り直し版）：https://aigptplan-cyber.github.io/super-super-market/top/v1/
+- v1.1（作り直し版）：https://aigptplan-cyber.github.io/super-super-market/top/v1/
 - v0.4.2（前の試作）：https://aigptplan-cyber.github.io/super-super-market/top/
 
 v1.0 の3Dモデル・音はすべて自作（プログラムで生成）。文字は Dela Gothic One / Yusei Magic / M PLUS Rounded 1c（SIL OFL 1.1）、描画は three.js（MIT）。
